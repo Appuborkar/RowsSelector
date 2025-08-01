@@ -6,6 +6,7 @@ import 'primereact/resources/themes/lara-light-blue/theme.css';
 import 'primereact/resources/primereact.min.css';
 import 'primeicons/primeicons.css';
 
+
 interface Product {
   id?: number;
   title?: string;
@@ -83,7 +84,7 @@ export default function RowSelectionPaginator() {
       <DataTable
         value={products}
         selection={selectedProducts}
-        onSelectionChange={(e) => setSelectedProducts(e.value)}
+        onSelectionChange={(e: { value: Product[] }) => setSelectedProducts(e.value)}
         dataKey="id"
         paginator
         rows={12}
