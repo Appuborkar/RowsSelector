@@ -1,0 +1,50 @@
+
+.hide-checkbox-icon .p-checkbox-icon {
+  display: none !important;
+}
+
+.input-box {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.custom-input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  outline: none;
+  width: 120px;
+}
+
+.submit-btn {
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #2563eb;
+}
+
+.custom-title-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.custom-chevron-icon {
+  font-size: 1rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+.p-datatable-custom .p-datatable-thead > tr > th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
