@@ -6,7 +6,6 @@ import 'primereact/resources/themes/lara-light-blue/theme.css';
 import 'primereact/resources/primereact.min.css';
 import 'primeicons/primeicons.css';
 
-
 interface Product {
   id?: number;
   title?: string;
@@ -29,13 +28,14 @@ export default function RowSelectionPaginator() {
       .then((res) => res.json())
       .then((data) => {
         const results: Product[] = data.data.map((item: any, index: number) => ({
-          id: index + 1,
+          
           title: item.title,
           place_of_origin: item.place_of_origin,
           artist_display: item.artist_display,
           inscriptions: item.inscriptions,
           date_start: item.date_start,
           date_end: item.date_end,
+          id: index + 1
         }));
         setProducts(results);
         setLoading(false);
