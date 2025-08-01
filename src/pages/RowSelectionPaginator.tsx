@@ -1,10 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
+import 'primeicons/primeicons.css';
 import { Column } from 'primereact/column';
 import { DataTable } from 'primereact/datatable';
 import { OverlayPanel } from 'primereact/overlaypanel';
-import 'primereact/resources/themes/lara-light-blue/theme.css';
 import 'primereact/resources/primereact.min.css';
-import 'primeicons/primeicons.css';
+import 'primereact/resources/themes/lara-light-blue/theme.css';
+import { useEffect, useRef, useState } from 'react';
 
 interface Product {
   id?: number;
@@ -89,6 +89,7 @@ export default function RowSelectionPaginator() {
         paginator
         rows={12}
         className="p-datatable-custom"
+        selectionMode="multiple"
       >
         <Column
           selectionMode="multiple"
